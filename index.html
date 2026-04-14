@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather site </title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="container">
+        <form id="search">
+            <i class="fas fa-location-dot"></i>
+            <input type="search" id="city-name" placeholder="Digite o nome da cidade">
+            <button type="submit" id="pesquisar"><i class="fas fa-search"></i></button>
+        </form>
+
+        <div id="city" class="city">
+            <h2 id="title">New york-EU</h2>
+        </div>
+        <div id="temperature">
+            <h1 id="temp">20°C</h1>
+            <p id="desc">Céu claro</p>
+        </div>
+
+        <div id="description">
+            <div id="temp-max">
+                <i id="temp-max-icon" class="fas fa-thermometer-half"></i>
+                <h4 id="temp-max-value">Máxima: 25°C</h4>
+            </div>
+            <div id="temp-min">
+                <i id="temp-min-icon" class="fas fa-thermometer-empty"></i>
+                <h4 id="temp-min-value">Mínima: 15°C</h4>
+            </div>
+            <div id="humidity">
+                <i id="humidity-icon" class="fas fa-droplet"></i>
+                <h4 id="humidity-level">Umidade: 60%</h4>
+            </div>
+            <div id="vento">
+                <i id="wind-icon" class="fas fa-wind"></i>
+                <h4 id="wind-speed">Vento: 10km/h</h4>
+            </div>
+        </div>
+
+        <div id="alert"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
